@@ -1,0 +1,3 @@
+El **administrador** cumplirá un papel fundamental en esta aplicación web, ya que será quien cree los usuarios, valide que los datos sean correctos y publique la grilla final de horarios por cursos. En caso de no estar de acuerdo con alguno de los horarios asignados resultantes del algoritmo realizado por el programa, tendrá la posibilidad de modificarlo manualmente.
+
+El **docente** como se ha mencionado anteriormente, será quien al asignársele un usuario ingresará al sistema y cargará su perfil personal, profesional y su disponibilidad horaria.
