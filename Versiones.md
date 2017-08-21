@@ -1,3 +1,6 @@
-_Grails: 2.3.11_
-_Java: 1.7_
-_Groovy: 2.1.9_
+## Versiones
+```
+Grails -> 2.3.11
+Java   -> 1.7
+Groovy -> 2.1.9
+```
