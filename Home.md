@@ -1,0 +1,3 @@
+El Organizador de materias institucionales u ORMATINS es una aplicación que intenta resolver la problemática actual de los institutos a la hora de gestionar la asignación de horarios por materia y curso a los docentes que componen el mismo.
+Para ello contará con un registro detallado de docentes los cuales tendrán que cargar una serie de datos personales (nombre y apellido, email, teléfono, etc), datos profesionales (materia y cursos en los que dicta, puntaje, etc) y datos relacionados a su disponibilidad horaria por día antes de que termine la fecha límite para la carga de perfil.
+Una vez que se da por finalizada la carga de perfiles, el administrador será el encargado de validar los datos de cada docente ya que el programa hará su cálculo de acuerdo a estos.
